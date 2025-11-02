@@ -1,0 +1,17 @@
+<div>
+  <h3 class="text-sm font-medium text-gray-700 mb-2"></h3>
+  <div class="flex flex-wrap gap-2 justify-center">
+    @for (interest of interests; track interest.name) {
+      <div
+        class="rounded-full px-3 py-1 border text-sm font-medium"
+        [style.background-color]="getBackgroundColor(interest)"
+        [style.border-color]="interest.color"
+        [style.color]="getTextColor(interest)"
+      >
+        {{ interest.name }}
+      </div>
+    } @empty {
+      <p class="text-sm text-gray-500 text-center">No interests added.</p>
+    }
+  </div>
+</div>

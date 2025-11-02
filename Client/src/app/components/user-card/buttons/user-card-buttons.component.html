@@ -1,0 +1,19 @@
+<div class="flex justify-around mt-6">
+  <button
+    (click)="sendLike()"
+    class="p-3 rounded-full bg-green-100 border-3 border-green-400 hover:bg-green-200 hover:scale-105 hover:cursor-pointer transition-all duration-250"
+  >
+    <lucide-icon
+      [img]="IconHeart"
+      [size]="32"
+      color="green"
+      name="heart"
+    ></lucide-icon>
+  </button>
+  <button
+    (click)="sendPass()"
+    class="p-3 rounded-full bg-red-100 border-3 border-red-400 hover:bg-red-200 hover:scale-105 hover:cursor-pointer transition-all duration-250"
+  >
+    <lucide-icon [img]="IconX" [size]="32" color="red" name="x"></lucide-icon>
+  </button>
+</div>
